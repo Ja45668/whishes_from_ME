@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>A Birthday Surprise ✦</title>
+<meta name="description" content="A little something, made just for you." />
+<meta name="theme-color" content="#0a0616" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%82%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Outfit:wght@200;300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── ambient layers ─────────────────────────────────────────── -->
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+
+<!-- ── heads-up display ───────────────────────────────────────── -->
+<header class="hud">
+  <div class="hud-brand">
+    <span class="hud-dot"></span>
+    <span>made with care</span>
+  </div>
+  <div class="hud-actions">
+    <button class="icon-btn" id="musicBtn" aria-pressed="false" title="Music">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="icon-btn-label">music</span>
+    </button>
+    <button class="icon-btn" id="fullBtn" title="Fullscreen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      <span class="icon-btn-label">fullscreen</span>
+    </button>
+  </div>
+</header>
+
+<main id="stage">
+
+  <!-- ══ SCENE 0 — the invitation ═════════════════════════════ -->
+  <section class="scene" id="scene-gift" data-scene="0" aria-label="The gift">
+    <div class="wrap stagger">
+      <p class="eyebrow">a very important day</p>
+      <h1 class="display">
+        <span class="line">Someone wonderful</span>
+        <span class="line">was born today</span>
+      </h1>
+      <p class="lede">And that someone is <em class="name-inline" id="introName">you</em>.</p>
+
+      <button class="gift" id="gift" aria-label="Open your gift">
+        <span class="gift-glow"></span>
+        <span class="gift-lid"><span class="gift-bow"><i></i><i></i><span class="knot"></span></span></span>
+        <span class="gift-box">
+          <span class="gift-ribbon-v"></span>
+          <span class="gift-shine"></span>
+        </span>
+        <span class="gift-shadow"></span>
+      </button>
+
+      <p class="hint" id="giftHint"><span class="tap-ring"></span>tap the gift to begin</p>
+    </div>
+  </section>
+
+  <!-- ══ SCENE 1 — the cake ═══════════════════════════════════ -->
+  <section class="scene" id="scene-cake" data-scene="1" aria-label="Blow out the candles">
+    <div class="wrap stagger">
+      <p class="eyebrow">step one</p>
+      <h2 class="display sm">Close your eyes &amp; <span class="grad">make a wish</span></h2>
+
+      <div class="cake-stage">
+        <div class="cake-light" id="cakeLight"></div>
+        <div class="cake" id="cake">
+          <div class="candles" id="candles"></div>
+          <div class="tier tier-3"><span class="frosting"></span></div>
+          <div class="tier tier-2"><span class="frosting"></span></div>
+          <div class="tier tier-1"><span class="frosting"></span></div>
+          <div class="plate"></div>
+        </div>
+      </div>
+
+      <div class="cta-slot">
+      <div class="blow-panel" id="blowPanel">
+        <p class="hint candle-hint">tap the candles, one by one</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="tapBtn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h9a3 3 0 1 0-3-3M3 12h13a3 3 0 1 1-3 3M3 16h7"/></svg>
+            or blow them all out at once
+          </button>
+        </div>
+      </div>
+
+      <div class="after-wish" id="afterWish" hidden>
+        <p class="wish-made">Wish made <span class="spark">✦</span></p>
+        <button class="btn btn-primary next-btn" data-goto="2">Now read this →</button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SCENE 2 — the letter ═════════════════════════════════ -->
+  <section class="scene" id="scene-letter" data-scene="2" aria-label="A letter for you">
+    <div class="wrap">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+        <div class="env-back"></div>
+        <div class="env-letter-peek"></div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal">✦</div>
+        <p class="hint env-hint">tap to open</p>
+      </div>
+
+      <article class="letter" id="letter" hidden>
+        <div class="letter-sheen"></div>
+        <p class="letter-to" id="letterTo">Dear you,</p>
+        <div class="letter-body" id="letterBody"></div>
+        <p class="letter-sign" id="letterSign"></p>
+        <button class="btn btn-primary next-btn" data-goto="3">Keep going →</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══ SCENE 3 — wishes ═════════════════════════════════════ -->
+  <section class="scene" id="scene-wishes" data-scene="3" aria-label="Wishes for your year">
+    <div class="wrap stagger">
+      <p class="eyebrow">step three</p>
+      <h2 class="display sm">Six wishes for <span class="grad">your year</span></h2>
+      <p class="lede sub">flip each one</p>
+      <div class="wish-grid" id="wishGrid"></div>
+      <button class="btn btn-primary next-btn" data-goto="4">One more thing →</button>
+    </div>
+  </section>
+
+  <!-- ══ SCENE 4 — balloons ═══════════════════════════════════ -->
+  <section class="scene" id="scene-balloons" data-scene="4" aria-label="Pop the balloons">
+    <div class="balloon-field" id="balloonField"></div>
+    <div class="wrap stagger balloon-copy">
+      <p class="eyebrow">step four</p>
+      <h2 class="display sm">Pop them <span class="grad">all</span></h2>
+      <p class="lede sub">there's something hiding behind them</p>
+      <div class="pop-count"><span id="popNow">0</span> <i>/</i> <span id="popTotal">9</span></div>
+      <button class="btn btn-primary next-btn" id="balloonNext" data-goto="5" hidden>See what's behind →</button>
+    </div>
+  </section>
+
+  <!-- ══ SCENE 5 — finale ═════════════════════════════════════ -->
+  <section class="scene" id="scene-finale" data-scene="5" aria-label="Happy birthday">
+    <div class="wrap">
+      <p class="eyebrow">and finally</p>
+      <h2 class="finale-title" id="finaleTitle" aria-label="Happy Birthday"></h2>
+      <p class="finale-name" id="finaleName"></p>
+      <p class="finale-sub" id="finaleSub"></p>
+      <div class="btn-row center">
+        <button class="btn btn-primary" id="moreConfetti">🎉 More confetti</button>
+        <button class="btn btn-ghost" id="replayBtn">↺ Watch it again</button>
+        <button class="btn btn-ghost" id="shareBtn" hidden>↗ Share</button>
+      </div>
+      <p class="micro toast" id="toast" hidden></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── scroll affordance (shown only when a scene overflows) ───── -->
+<div class="scroll-cue" id="scrollCue" hidden aria-hidden="true">
+  <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+</div>
+
+<!-- ── progress dots ──────────────────────────────────────────── -->
+<nav class="dots" id="dots" aria-label="Progress"></nav>
+
+<script src="js/config.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/background.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
