@@ -17,7 +17,7 @@ window.CONFIG = {
   letter: [
     "You know what? I entered college thinking I would get a degree, but somewhere I ended up finding someone like u with whom I can share my random thoughts and be myself completely.",
     "I don't think I've ever properly told you how much you mean to me, but yeah But every time you come running to me with your happy moments, your impulsive decisions, your problems, or even the most random things you want to discuss, it reminds me how much love and trust there is in our friendship.,
-     "And honestly, that means more to me than you know. . You show up, you care loudly, you laugh at your own jokes before you finish them and honestly, the world needs more people like you.",
+     "And honestly, that means more to me than you know. You show up, you care loudly, you laugh at your own jokes before you finish them and honestly, the world needs more people like you.",
     "So here's to another year of you!. May this year be kinder than you expect, filled with laughter that's impossible to control, happiness that finds you in the smallest moments, and memories so beautiful that you can't wait to come running and tell me all about them.",
      "And whatever you've been silently wishing for, whatever little dreams you've been holding close to your heart, I hope they all find their way to you, in the most beautiful ways possible"
     
