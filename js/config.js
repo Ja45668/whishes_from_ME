@@ -6,13 +6,13 @@
 window.CONFIG = {
 
   /* ── Her name. This shows up everywhere. ────────────────── */
-  name: "Kiru!",
+  name: "Kiru !",
 
   /* Optional: the age she's turning. Set to null to hide it. */
   age: null,
 
   /* ── The letter ─────────────────────────────────────────── */
-  letterTo: "Dear {Kiruthika},",
+  letterTo: "Dear Kiruthika,",
 
   letter: [
   "You know what? I entered college thinking I would get a degree, but somewhere along the way, I ended up finding someone like you, with whom I can share my random thoughts and be myself completely.",
@@ -43,7 +43,7 @@ window.CONFIG = {
   balloonReveal: "Told you it was worth it ✦",
 
   /* ── The finale ─────────────────────────────────────────── */
-  finaleTitle: "Happy Birthday KIRUUUU",
+  finaleTitle: "Happy Birthday",
   finaleSub: "Here's to you — today, and every day after.",
 
   /* ── Music: play the birthday melody automatically? ─────── */
