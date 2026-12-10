@@ -6,7 +6,7 @@
 window.CONFIG = {
 
   /* ── Her name. This shows up everywhere. ────────────────── */
-  name: "Jayalakshmi",
+  name: "Kiru!",
 
   /* Optional: the age she's turning. Set to null to hide it. */
   age: null,
@@ -15,13 +15,15 @@ window.CONFIG = {
   letterTo: "Dear {name},",
 
   letter: [
-    "I couldn't wrap up a whole year of good luck, so I built you this instead a small corner of the internet that exists for exactly one reason: you.",
-    "You have this way of making ordinary days feel like they're worth remembering. You show up, you care loudly, you laugh at your own jokes before you finish them and honestly, the world is a warmer place because you're in it.",
-    "So here's to the year ahead. May it be kinder than you expect, louder in all the best ways, and full of the kind of moments you'll want to tell someone about the second they happen.",
-    "Whatever you wished for back there I hope it finds you."
+    "You know what? I entered college thinking I would get a degree, but somewhere I ended up finding someone like u with whom I can share my random thoughts and be myself completely.",
+    "I don't think I've ever properly told you how much you mean to me, but yeah But every time you come running to me with your happy moments, your impulsive decisions, your problems, or even the most random things you want to discuss, it reminds me how much love and trust there is in our friendship.,
+     "And honestly, that means more to me than you know. . You show up, you care loudly, you laugh at your own jokes before you finish them and honestly, the world needs more people like you.",
+    "So here's to another year of you!. May this year be kinder than you expect, filled with laughter that's impossible to control, happiness that finds you in the smallest moments, and memories so beautiful that you can't wait to come running and tell me all about them.",
+     "And whatever you've been silently wishing for, whatever little dreams you've been holding close to your heart, I hope they all find their way to you, in the most beautiful ways possible"
+    
   ],
 
-  signature: "Happy birthday. ✦",
+  signature: "Happy birthday my Girl! ❤️✦",
 
   /* ── The six flip cards ─────────────────────────────────── */
   wishes: [
@@ -38,7 +40,7 @@ window.CONFIG = {
   balloonReveal: "Told you it was worth it ✦",
 
   /* ── The finale ─────────────────────────────────────────── */
-  finaleTitle: "Happy Birthday",
+  finaleTitle: "Happy Birthday KIRUUUU",
   finaleSub: "Here's to you — today, and every day after.",
 
   /* ── Music: play the birthday melody automatically? ─────── */
